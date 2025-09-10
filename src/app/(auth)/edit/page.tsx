@@ -53,7 +53,7 @@ export default function EditPage() {
       <div className="flex p-6 gap-6 justify-center flex-col md:flex-row">
         <EditTabs activeTab={activeTab} onTabChange={setActiveTab} />
 
-        <div>
+        <div className="md:w-100">
           <EditTabContent activeTab={activeTab} />
 
           <button
