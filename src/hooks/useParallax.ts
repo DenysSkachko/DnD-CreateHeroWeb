@@ -17,8 +17,8 @@ export const useParallaxMouse = (
   options: ParallaxOptions = {}
 ) => {
   const {
-    strengthX = 200,
-    strengthY = 100,
+    strengthX = 0,
+    strengthY = 0,
     duration = 0.3,
     ease = 'power3.out',
   } = options
